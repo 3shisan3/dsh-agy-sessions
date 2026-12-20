@@ -1,0 +1,4 @@
+- insert:
+    - id: agy-sessions
+      name: dsh-agy-sessions
+      config: {}

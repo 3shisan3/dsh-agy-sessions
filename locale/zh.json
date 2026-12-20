@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agy 多轮会话",
+    "description": "通过本机 Antigravity CLI 选模型、创建命名会话并追问。需要已登录及完全权限。规划模式，重载后名称失效。"
+  }
+}
