@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agy sessions",
+    "description": "Start and resume named Antigravity CLI conversations in plan mode. Requires a local login and full access. Names last until reload."
+  }
+}
